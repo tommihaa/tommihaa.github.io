@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Anti-Backgammon</title>
+<!-- Short address for Anti-Backgammon position links. The DailyGammon forum wraps a message at
+     about 72 characters and only links http addresses, so links point here and this page passes
+     the position (the part after #) on to the board. -->
+<script>
+  location.replace('https://tommihaa.github.io/anti-backgammon-play/' + location.hash);
+</script>
+<style>
+  :root { color-scheme: light dark; --text: #1d1a16; --bg: #faf7f1; --link: #8a3b12; }
+  @media (prefers-color-scheme: dark) { :root { --text: #e6e1d8; --bg: #17150f; --link: #e39a6b; } }
+  body { margin: 0; padding: 32px 16px; background: var(--bg); color: var(--text); font: 16px/1.5 system-ui, sans-serif; }
+  a { color: var(--link); }
+</style>
+</head>
+<body>
+<p><a id="go" href="https://tommihaa.github.io/anti-backgammon-play/">Open the Anti-Backgammon board</a></p>
+<script>document.getElementById('go').href += location.hash;</script>
+</body>
+</html>
