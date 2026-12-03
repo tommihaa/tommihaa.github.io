@@ -9,11 +9,11 @@ niihin. Repon sivut:
 - `index.html`: portfolio suomeksi.
 - `en/index.html`: sama englanniksi. Kieliversiot linkittävät toisiinsa ja kertovat
   toisistaan `hreflang`-merkinnöillä.
-- `dg-android/index.html`: DG Android -sovelluksen suljetun testin liittymisohje
+- `dg-android/index.html`: DG Android -sovelluksen esittelysivu Google Play -linkkeineen
   (englanniksi). Kuvakaappaukset ovat kansiossa `dg-android/kuvat/`.
 
 Portfolion kieliversiot jakavat tyylit (`styles.css`) ja ikonin (`favicon.svg`).
-Testisivulla on omat tyylit sivun sisällä.
+Esittelysivulla on omat tyylit sivun sisällä.
 
 `.nojekyll` estää Jekyll-käsittelyn, joka muuten ajettaisiin oletuksena ja toisi
 templaattimoottorin ilman että sitä valittiin.
